@@ -1,16 +1,51 @@
-## Hi there 👋
+# Hi, I'm Sharanvir Singh 👋
 
-<!--
-**sharanvir/sharanvir** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Full Stack Web Developer
 
-Here are some ideas to get you started:
+I build modern, responsive web applications using JavaScript and the MERN stack. I enjoy creating clean user experiences, solving problems, and continuously learning new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Tech Stack
+
+### Frontend
+- JavaScript
+- React
+- Next.js
+- HTML5
+- CSS3
+- Tailwind CSS
+
+### Backend
+- Node.js
+- Express.js
+
+### Database
+- MongoDB
+
+### Tools
+- Git
+- GitHub
+- VS Code
+
+---
+
+## 🌱 Currently
+
+- Building full-stack web applications
+- Learning advanced React and Next.js
+- Preparing for software development internships
+
+---
+
+## 📌 Featured Projects
+
+- Smart Task Manager
+- Password Manager
+- Patreon Clone
+- Netflix Clone
+- X (Twitter) Clone
+
+---
+
+⭐ Always learning and building.
